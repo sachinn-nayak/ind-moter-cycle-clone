@@ -1,8 +1,8 @@
-import Navigation from '@/components/Navigation';
-import Hero from '@/components/Hero';
-import Models from '@/components/Models';
-import Features from '@/components/Features';
-import Footer from '@/components/Footer';
+import Navigation from '@/components/layout/Navigation';
+import Hero from '@/components/sections/Hero';
+import Models from '@/components/sections/Models';
+import Features from '@/components/sections/Features';
+import Footer from '@/components/layout/Footer';
 
 export default function Home() {
   return (
@@ -15,4 +15,3 @@ export default function Home() {
     </main>
   );
 }
-

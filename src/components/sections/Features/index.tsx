@@ -1,4 +1,4 @@
-const features = [
+const FEATURES_DATA = [
   {
     title: 'Premium Craftsmanship',
     description: 'Handcrafted with attention to detail and American heritage',
@@ -51,7 +51,7 @@ export default function Features() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {features.map((feature, index) => (
+          {FEATURES_DATA.map((feature, index) => (
             <div
               key={index}
               className="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 text-center"

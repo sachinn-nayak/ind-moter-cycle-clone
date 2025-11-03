@@ -1,6 +1,6 @@
-import Navigation from '@/components/Navigation';
-import ModelConfigurator from '@/components/ModelConfigurator';
-import Footer from '@/components/Footer';
+import Navigation from '@/components/layout/Navigation';
+import ModelConfigurator from '@/components/configurator/ModelConfigurator';
+import Footer from '@/components/layout/Footer';
 
 export default function ConfiguratorPage() {
   return (
@@ -14,4 +14,3 @@ export default function ConfiguratorPage() {
     </main>
   );
 }
-

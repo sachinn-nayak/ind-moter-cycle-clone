@@ -1,11 +1,5 @@
 import Link from 'next/link';
-
-const footerLinks = {
-  shop: ['Models', 'Build & Price', 'Accessories', 'Apparel', 'Parts'],
-  support: ['Locate Dealer', 'Service', 'Warranty', 'FAQ', 'Contact Us'],
-  company: ['About', 'Careers', 'News', 'Events', 'Investor Relations'],
-  connect: ['Facebook', 'Instagram', 'Twitter', 'YouTube', 'Newsletter'],
-};
+import { FOOTER_LINKS } from '@/lib/constants';
 
 export default function Footer() {
   return (
@@ -51,7 +45,7 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-semibold mb-4">Shop</h4>
             <ul className="space-y-2">
-              {footerLinks.shop.map((link) => (
+              {FOOTER_LINKS.shop.map((link) => (
                 <li key={link}>
                   <Link href={`#${link.toLowerCase()}`} className="hover:text-indian-red transition-colors">
                     {link}
@@ -64,7 +58,7 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-semibold mb-4">Support</h4>
             <ul className="space-y-2">
-              {footerLinks.support.map((link) => (
+              {FOOTER_LINKS.support.map((link) => (
                 <li key={link}>
                   <Link href={`#${link.toLowerCase()}`} className="hover:text-indian-red transition-colors">
                     {link}
@@ -77,7 +71,7 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-semibold mb-4">Company</h4>
             <ul className="space-y-2">
-              {footerLinks.company.map((link) => (
+              {FOOTER_LINKS.company.map((link) => (
                 <li key={link}>
                   <Link href={`#${link.toLowerCase()}`} className="hover:text-indian-red transition-colors">
                     {link}

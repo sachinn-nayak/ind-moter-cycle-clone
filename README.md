@@ -31,16 +31,33 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 ```
 ├── src/
-│   ├── app/
-│   │   ├── layout.tsx      # Root layout
-│   │   ├── page.tsx         # Homepage
-│   │   └── globals.css      # Global styles
-│   └── components/
-│       ├── Navigation.tsx   # Navigation bar
-│       ├── Hero.tsx         # Hero section
-│       ├── Models.tsx       # Model showcase
-│       ├── Features.tsx     # Features section
-│       └── Footer.tsx       # Footer component
+│   ├── app/                          # Next.js App Router
+│   │   ├── configurator/
+│   │   │   └── page.tsx              # Configurator page
+│   │   ├── layout.tsx                # Root layout
+│   │   ├── page.tsx                  # Homepage
+│   │   └── globals.css                # Global styles
+│   ├── components/                   # React components
+│   │   ├── layout/                   # Layout components
+│   │   │   ├── Navigation/
+│   │   │   │   └── index.tsx          # Main navigation
+│   │   │   └── Footer/
+│   │   │       └── index.tsx          # Footer component
+│   │   ├── sections/                 # Page sections
+│   │   │   ├── Hero/
+│   │   │   │   └── index.tsx          # Hero section
+│   │   │   ├── Models/
+│   │   │   │   └── index.tsx          # Models showcase
+│   │   │   └── Features/
+│   │   │       └── index.tsx          # Features section
+│   │   └── configurator/              # Configurator components
+│   │       └── ModelConfigurator/
+│   │           └── index.tsx           # Main configurator
+│   ├── lib/                           # Utility functions & constants
+│   │   ├── constants.ts               # App constants (models, footer links)
+│   │   └── configurator.ts            # Configurator utilities
+│   └── types/                         # TypeScript type definitions
+│       └── configurator.ts            # Configurator types
 ├── package.json
 ├── tailwind.config.ts
 └── tsconfig.json
@@ -56,7 +73,8 @@ npm start
 ## Customization
 
 - **Colors**: Edit `tailwind.config.ts` to customize the color scheme
-- **Models**: Update the models array in `src/components/Models.tsx`
+- **Models**: Update the models array in `src/lib/constants.ts`
+- **Configurator Options**: Modify types and utilities in `src/types/configurator.ts` and `src/lib/configurator.ts`
 - **Content**: Modify component files to update text and images
 
 ## Technologies Used
